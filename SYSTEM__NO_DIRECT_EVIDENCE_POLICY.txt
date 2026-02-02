@@ -1,0 +1,7 @@
+SYSTEM POLICY — NO DIRECT EVIDENCE MODE
+
+This report engine is fail-closed. If no direct evidence is found in the OPEN_OK corpus for a given section/topic,
+the engine will not fabricate facts. Instead, it will produce a "NO_DIRECT_EVIDENCE" placeholder subtopic indicating
+that no eligible evidence was retrieved under the current OPEN_OK constraints.
+
+This is a system-generated notice (not a third-party copyrighted text).
